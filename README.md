@@ -102,7 +102,6 @@ robot-manipulation/
 └── README.md
 ```
 
-*The structure above represents the intended organization. Update it to match the final repository.*
 
 ## Installation and Setup
 
